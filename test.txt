@@ -1,0 +1,12 @@
+Node.js HTTP Server (Core Modules Only)
+
+Create an HTTP server using Node.js core modules (no Express, nonpm packages).
+The server must run on port 3000 and support the following routes.
+
+-> GET /updateUser (Append a new visitor entry with the current 
+    timestamp to visitors.log)
+-> GET /saveLog (Read and return the full contents of visitors.log)
+-> POST /backup (Copy the contents of vistors.log into a 
+    new file backup.log)
+-> GET /clearLog (Clear the contents of visitors.log)
+-> GET /serverInfo (Return system information in JSON format)
